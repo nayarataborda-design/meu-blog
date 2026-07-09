@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00bfff;
+}
+
+.hero{
+    background:linear-gradient(120deg,#00bfff,#0066ff);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    margin-bottom:25px;
+}
+
+#search{
+    width:300px;
+    max-width:90%;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    outline:none;
+}
+
+.posts{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    padding:50px 10%;
+}
+
+.post{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.post:hover{
+    transform:translateY(-8px);
+}
+
+.post img{
+    width:100%;
+}
+
+.post h2{
+    padding:20px 20px 10px;
+}
+
+.post p{
+    padding:0 20px 20px;
+}
+
+.post button{
+    margin:0 20px 20px;
+    padding:12px 25px;
+    border:none;
+    background:#0066ff;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.post button:hover{
+    background:#004bcc;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    margin:10px;
+}
+
+.hero h1{
+    font-size:35px;
+}
+
+}
